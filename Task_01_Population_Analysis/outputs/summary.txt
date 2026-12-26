@@ -1,0 +1,25 @@
+Total people: 600
+Average age: 33.7
+Median age: 34.0
+
+Count by Gender:
+Gender
+Male      305
+Female    278
+Other      17
+
+Count by Age_Group:
+Age_Group
+31-45    213
+18-30    152
+0-17     101
+46-60     98
+61+       36
+
+Count by City:
+City
+Chennai      134
+Delhi        127
+Hyderabad    125
+Mumbai       113
+Bengaluru    101
